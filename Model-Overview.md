@@ -21,7 +21,7 @@ Most use-cases require that data be associated with a user identity, for example
 identities = MParticle::UserIdentities.new
 identities.customerid = '123456'
 identities.email = 'user@example.com'
-batch.identities = identities
+batch.user_identities = identities
 ```
 
 ## [Device Information](https://github.com/mParticle/mparticle-ruby-sdk/blob/master/docs/DeviceInformation.md)
